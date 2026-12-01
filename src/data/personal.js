@@ -1,8 +1,11 @@
 
 const personal = {
   name: "Jerbin M",
+
   role: "Developer & Cloud Computing Enthusiast",
+
   tagline: "I CREATE BEYOND LIMITS.",
+
   description:
     "Exploring technology, building creative solutions, and turning ideas into reality.",
 
@@ -12,6 +15,23 @@ const personal = {
     github: "https://github.com/Jerbin-dev",
     linkedin: "YOUR_LINKEDIN_URL",
   },
+
+  // About section information
+  about:
+    "I'm a Computer Science Engineering student passionate about technology, software development, and cloud computing. I enjoy exploring new technologies, solving problems, and building practical projects that turn ideas into reality.",
+
+  education: "B.Tech Computer Science Engineering",
+
+  institution: "Karunya Institute of Technology and Sciences",
+
+  currentStatus: "3rd Year Student",
+
+  focusAreas: [
+    "Cloud Computing",
+    "Software Development",
+    "Artificial Intelligence",
+    "Problem Solving",
+  ],
 };
 
 export default personal;
