@@ -13,7 +13,7 @@ const skills = [
   },
   {
     category: "Core Skills",
-    items: ["Problem Solving"],
+    items: ["Problem Solving","Communication"],
   },
 ];
 

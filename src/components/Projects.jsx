@@ -5,6 +5,7 @@ import projects from "../data/projects";
 function Projects() {
   return (
     <section className="projects-section" id="projects">
+
       <div className="projects-heading">
         <span className="section-label">04 / SELECTED WORK</span>
         <h2>
@@ -21,48 +22,60 @@ function Projects() {
           <motion.article
             className="project-card"
             key={project.id}
-            initial={{ opacity: 0, y: 50 }}
+            initial={{ opacity: 0, y: 35 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: index * 0.15 }}
-            whileHover={{ y: -10 }}
+            transition={{ duration: 0.6, delay: index * 0.12 }}
           >
-            <div className="project-visual">
+
+            <div className="project-top">
               <span className="project-number">
-                {project.number}
+                PROJECT / {project.number}
               </span>
-              <div className="project-orb"></div>
-              <span className="project-category">
-                {project.category}
+
+              <span className="project-status">
+                {project.status}
               </span>
             </div>
 
-            <div className="project-content">
-              <div className="project-status">
-                {project.status}
-              </div>
-
+            <div className="project-title-row">
               <h3>{project.name}</h3>
-              <p>{project.description}</p>
+              <span className="project-arrow">↗</span>
+            </div>
 
-              <div className="project-technologies">
-                {project.technologies.map((tech) => (
-                  <span key={tech}>{tech}</span>
-                ))}
-              </div>
+            <span className="project-category">
+              {project.category}
+            </span>
 
+            <p className="project-description">
+              {project.description}
+            </p>
+
+            <div className="project-technologies">
+              {project.technologies.map((tech) => (
+                <span key={tech}>{tech}</span>
+              ))}
+            </div>
+
+            <div className="project-footer">
               <a
                 href={project.github}
                 target="_blank"
                 rel="noreferrer"
                 className="project-link"
               >
-                View Repository ↗
+                EXPLORE REPOSITORY <span>↗</span>
               </a>
+
+              <span className="project-index">
+                {project.number} / {String(projects.length).padStart(2, "0")}
+              </span>
             </div>
+
           </motion.article>
         ))}
       </div>
+
     </section>
   );
 }

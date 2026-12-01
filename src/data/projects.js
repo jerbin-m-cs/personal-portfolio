@@ -7,7 +7,7 @@ const projects = [
     description:
       "A smart timetable and reminder application that helps students manage classes, schedules, and academic updates.",
     technologies: ["Flutter", "Dart", "Supabase"],
-    github: "YOUR_CLASSPING_GITHUB_URL",
+    github: "https://github.com/jerbin-m-cs/classping.git",
     status: "Developed",
     number: "01",
   },

@@ -6,16 +6,22 @@ function About() {
   return (
     <section className="about-section" id="about">
 
-      <div className="about-heading">
-        <span className="section-label">02 / ABOUT ME</span>
-        <h2>
-          A little about <span>my journey.</span>
-        </h2>
-      </div>
+      
+<div className="about-heading">
+  <span className="section-label">
+    02 / ABOUT ME
+  </span>
+
+  <h2>
+    A little about
+    <span className="heading-highlight"> my journey.</span>
+  </h2>
+</div>
+
 
       <div className="about-grid">
 
-        {/* 3D PROFILE CARD */}
+        {/* FUTURISTIC PROFILE CARD */}
 
         <motion.div
           className="profile-card"
@@ -26,22 +32,31 @@ function About() {
         >
 
           <div className="profile-card-top">
-            <span>PROFILE / 001</span>
+            <span className="profile-label">PERSONAL PROFILE</span>
+
             <span className="profile-status">
               <span className="status-dot"></span>
               ONLINE
             </span>
           </div>
 
-          <div className="profile-avatar">
+          <div className="profile-visual">
 
-            <div className="orbit orbit-one"></div>
-            <div className="orbit orbit-two"></div>
-            <div className="orbit orbit-three"></div>
+            <div className="profile-grid"></div>
+            <div className="profile-glow"></div>
 
-            <div className="avatar-core">
-              JM
+            <div className="profile-photo">
+              <img
+                src="about/about_jer.png"
+                alt="Jerbin M"
+              />
             </div>
+
+            <div className="photo-frame frame-top"></div>
+            <div className="photo-frame frame-bottom"></div>
+
+            <span className="visual-index"></span>
+            <span className="visual-coordinate"></span>
 
           </div>
 
@@ -54,17 +69,17 @@ function About() {
 
           <div className="profile-details">
 
-            <div>
+            <div className="profile-detail">
               <span>EDUCATION</span>
               <p>{personal.education}</p>
             </div>
 
-            <div>
+            <div className="profile-detail">
               <span>INSTITUTION</span>
               <p>{personal.institution}</p>
             </div>
 
-            <div>
+            <div className="profile-detail">
               <span>CURRENT STATUS</span>
               <p>{personal.currentStatus}</p>
             </div>
@@ -88,9 +103,7 @@ function About() {
           transition={{ duration: 0.8, delay: 0.2 }}
         >
 
-          <span className="about-kicker">
-            WHO AM I?
-          </span>
+          <span className="about-kicker">WHO AM I?</span>
 
           <h3>
             Turning curiosity into

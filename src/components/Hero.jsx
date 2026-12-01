@@ -51,8 +51,8 @@ function Hero() {
       <div className="hero-visual">
         <HeroScene />
         <div className="orb-caption">
-          <span>01 / DIGITAL UNIVERSE</span>
-          <span>INTERACTIVE EXPERIENCE</span>
+          <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;01 / ENTER MY WORLD &nbsp;&nbsp;&nbsp;&nbsp;
+          DREAM. CREATE. INNOVATE. </span>
         </div>
       </div>
 

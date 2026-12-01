@@ -2,7 +2,7 @@
 const personal = {
   name: "Jerbin M",
 
-  role: "Developer & Cloud Computing Enthusiast",
+  role: "Aspiring Software Developer & Cloud Computing Enthusiast",
 
   tagline: "I CREATE BEYOND LIMITS.",
 
@@ -12,8 +12,8 @@ const personal = {
   email: "jerbin.m.cs@gmail.com",
 
   social: {
-    github: "https://github.com/Jerbin-dev",
-    linkedin: "YOUR_LINKEDIN_URL",
+    github: "https://github.com/jerbin-m-cs",
+    linkedin: "https://www.linkedin.com/in/jerbinm/",
   },
 
   // About section information
