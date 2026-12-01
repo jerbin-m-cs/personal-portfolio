@@ -9,7 +9,7 @@ const personal = {
   description:
     "Exploring technology, building creative solutions, and turning ideas into reality.",
 
-  email: "your-email@example.com",
+  email: "jerbin.m.cs@gmail.com",
 
   social: {
     github: "https://github.com/Jerbin-dev",
