@@ -20,6 +20,15 @@ const certificates = [
     credentialUrl: "",
   },
   {
+    id: 1,
+    title: "Introduction to Cloud Infrastructure: Describe cloud concepts",
+    issuer: "Microsoft Learn",
+    date: "2026",
+    level: "industry",
+    image: "/certificates/introduction_cloud_infrastructure.jpg",
+    credentialUrl: "",
+  },
+  {
     id: 3,
     title: "Software Developer Internship",
     issuer: "Advfiction",
