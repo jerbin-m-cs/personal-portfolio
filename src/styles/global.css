@@ -2026,14 +2026,11 @@ section {
 ================================= */
 
 .certificates-section {
-  padding: 120px 8%;
-  background:
-    radial-gradient(
-      circle at 80% 20%,
-      rgba(139, 92, 246, 0.08),
-      transparent 35%
-    ),
-    #080b14;
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 80px 8% 110px;
+  background: #080b14;
 }
 
 .certificates-heading {
@@ -2532,3 +2529,316 @@ section {
   }
 }
 
+
+
+/* ================================
+   ACHIEVEMENTS SECTION
+================================ */
+
+.achievements-section {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 110px 7%;
+  background: transparent;
+}
+
+.achievements-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.achievements-heading {
+  width: 100%;
+  text-align: center;
+  margin: 0 auto 55px;
+}
+
+.achievements-kicker {
+  display: inline-block;
+  color: #00d9ff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 14px;
+}
+
+.achievements-heading h2 {
+  color: #e5e7eb;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  margin: 0 0 15px;
+}
+
+.achievements-heading h2 span {
+  color: #00d9ff;
+}
+
+.achievements-heading p {
+  color: #9ca3af;
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 550px;
+  margin: 0 auto;
+}
+
+/* Grid */
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 480px));
+  justify-content: center;
+  gap: 28px;
+}
+
+/* Achievement card */
+
+.achievement-card {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+  border: 1px solid rgba(0, 217, 255, 0.2);
+  border-radius: 18px;
+  background: #0b101b;
+  transition: transform 0.35s ease, border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.achievement-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(0, 217, 255, 0.7);
+  box-shadow: 0 15px 35px rgba(0, 217, 255, 0.1);
+}
+
+/* Full image visibility - no face or award cropping */
+
+.achievement-image {
+  position: relative;
+  width: 100%;
+  height: 360px;
+  overflow: hidden;
+  background: #080b14;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.achievement-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  transition: transform 0.5s ease;
+}
+
+.achievement-card:hover .achievement-image img {
+  transform: scale(1.025);
+}
+
+.achievement-number {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  padding: 7px 12px;
+  border-radius: 7px;
+  color: #00d9ff;
+  background: rgba(8, 11, 20, 0.9);
+  border: 1px solid rgba(0, 217, 255, 0.35);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+/* Card content */
+
+.achievement-content {
+  padding: 24px 26px 28px;
+}
+
+.achievement-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+  color: #00d9ff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.achievement-meta span:last-child {
+  color: #9ca3af;
+  white-space: nowrap;
+}
+
+.achievement-content h3 {
+  color: #e5e7eb;
+  font-size: 1.3rem;
+  line-height: 1.4;
+  margin: 0 0 12px;
+}
+
+.achievement-content p {
+  color: #9ca3af;
+  font-size: 0.94rem;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .achievements-section {
+    padding: 75px 20px;
+  }
+
+  .achievements-heading {
+    margin-bottom: 35px;
+  }
+
+  .achievements-grid {
+    grid-template-columns: minmax(0, 480px);
+  }
+
+  .achievement-image {
+    height: 320px;
+  }
+
+  .achievement-content {
+    padding: 21px;
+  }
+  .achievements-section {
+    padding-bottom: 55px;
+  }
+
+  .certificates-section {
+    padding-top: 55px;
+  }
+}
+/* ACHIEVEMENTS TO CERTIFICATES SPACING */
+
+.achievements-section {
+  padding-bottom: 75px;
+}
+
+.certificates-section {
+  padding-top: 75px;
+}
+
+/* Keep both sections on the same base background */
+.achievements-section,
+.certificates-section {
+  background-color: #080b14;
+}
+
+
+/* =========================================
+   GLOBAL SECTION DESIGN CONSISTENCY
+========================================= */
+
+/* Same base background for all content sections */
+
+.skills-section,
+.projects-section,
+.experience-section,
+.achievements-section,
+.certificates-section,
+.contact-section {
+  background: var(--bg-primary);
+}
+
+/* Same heading alignment and width */
+
+.skills-heading,
+.projects-heading,
+.experience-heading,
+.achievements-heading,
+.certificates-heading {
+  width: 100%;
+  max-width: 750px;
+  margin: 0 0 65px;
+  text-align: left;
+}
+
+/* Same heading typography */
+
+.skills-heading h2,
+.projects-heading h2,
+.experience-heading h2,
+.achievements-heading h2,
+.certificates-heading h2 {
+  margin: 20px 0;
+  color: var(--text-primary);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+/* Same cyan-to-purple heading gradient */
+
+.skills-heading h2 span,
+.projects-heading h2 span,
+.experience-heading h2 span,
+.achievements-heading h2 span,
+.certificates-heading h2 span {
+  background: linear-gradient(
+    100deg,
+    #00d9ff 0%,
+    #38a8ff 45%,
+    #8b5cf6 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Same description style */
+
+.skills-heading p,
+.projects-heading p,
+.experience-heading p,
+.achievements-heading p,
+.certificates-heading p {
+  max-width: 600px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* Achievement heading follows other sections */
+
+.achievements-heading {
+  text-align: left;
+}
+
+/* Preserve consistent alignment on tablet */
+
+@media (max-width: 900px) {
+  .projects-heading {
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
+
+/* Mobile heading adjustments */
+
+@media (max-width: 600px) {
+  .skills-heading,
+  .projects-heading,
+  .experience-heading,
+  .achievements-heading,
+  .certificates-heading {
+    margin-bottom: 40px;
+  }
+
+  .skills-heading h2,
+  .projects-heading h2,
+  .experience-heading h2,
+  .achievements-heading h2,
+  .certificates-heading h2 {
+    font-size: clamp(2rem, 9vw, 2.8rem);
+  }
+}

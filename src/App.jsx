@@ -11,6 +11,7 @@ const Projects = lazy(() => import("./components/Projects"));
 const Experience = lazy(() => import("./components/Experience"));
 const Contact = lazy(() => import("./components/Contact"));
 const Footer = lazy(() => import("./components/Footer"));
+import Achievements from "./components/Achievements";
 
 function App() {
   return (
@@ -25,6 +26,7 @@ function App() {
           <Skills />
           <Projects />
           <Experience />
+          <Achievements />
 <Certificates />
 <Contact />
         </Suspense>
